@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administracion HUMAN</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f3f7f4;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    .contenedor {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-left: 6px solid #15803d;
+      border-right: 6px solid #15803d;
+      border-top: 1px solid #d1e7d6;
+      border-bottom: 1px solid #d1e7d6;
+      border-radius: 10px;
+      padding: 28px 24px;
+    }
+
+    h1 {
+      margin: 0 0 14px 0;
+      font-size: 2rem;
+      color: #15803d;
+      border-bottom: 2px solid #bbf7d0;
+      padding-bottom: 10px;
+    }
+
+    .aviso {
+      background-color: #f0fdf4;
+      border-left: 4px solid #22c55e;
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      color: #166534;
+      margin: 12px 0 22px 0;
+    }
+
+    #vista-grande {
+      background-color: #14532d;
+      color: #ffffff;
+      padding: 26px 22px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    #vista-grande h2 {
+      margin: 0 0 10px 0;
+      font-size: 1.45rem;
+      color: #bbf7d0;
+    }
+
+    #vista-grande p {
+      margin: 0 0 18px 0;
+      color: #ecfdf5;
+    }
+
+    .enlaces-pdf {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .enlaces-pdf a {
+      display: inline-block;
+      background-color: #22c55e;
+      color: #052e16;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 9px 14px;
+      border-radius: 8px;
+      transition: background-color 0.15s ease;
+    }
+
+    .enlaces-pdf a:hover {
+      background-color: #4ade80;
+    }
+
+    .tres-lineas {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .linea {
+      width: 100%;
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 1rem;
+      font-weight: 500;
+      font-family: inherit;
+      color: #1f2937;
+      background-color: #f9fafb;
+      border: 1px solid #d1d5db;
+      border-left: 5px solid #86efac;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .linea:hover {
+      background-color: #f0fdf4;
+      border-color: #16a34a;
+    }
+
+    .linea.activa {
+      background-color: #dcfce7;
+      border-color: #15803d;
+      border-left-width: 6px;
+      color: #14532d;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Administración HUMAN</h1>
+
+    <p>¡Bienvenidos a Administración HUMAN! Una de la serie de páginas que tengo alrededor de distintas materias, en este caso con el fin de ayudar a los estudiantes de la carrera técnica de Administración.</p>
+
+    <p class="aviso">Por favor corroboren la información vista en esta página y no la asuman como 100% verídica porque pueden existir errores en el contenido proporcionado aquí.</p>
+
+    <section id="vista-grande">
+      <h2 id="vista-titulo">1. Administración y Recursos Humanos</h2>
+      <p id="vista-resumen">Incluye clasificación de empresas, FODA, proceso administrativo, reclutamiento, contratos y cálculo de nómina.</p>
+      <div class="enlaces-pdf">
+        <a id="vista-link1" href="01fundamentosyprocesoadministrativo.pdf">Fundamentos y procesos administrativos</a>
+        <a id="vista-link2" href="02recursoshumanosygestionlaboral.pdf">Recursos humanos y gestión laboral</a>
+      </div>
+    </section>
+
+    <div class="tres-lineas">
+      <button type="button" class="linea activa"
+        data-titulo="1. Administración y Recursos Humanos"
+        data-resumen="Incluye clasificación de empresas, FODA, proceso administrativo, reclutamiento, contratos y cálculo de nómina."
+        data-pdf1="01fundamentosyprocesoadministrativo.pdf"
+        data-nombre1="Fundamentos y procesos administrativos"
+        data-pdf2="02recursoshumanosygestionlaboral.pdf"
+        data-nombre2="Recursos humanos y gestión laboral">
+        Línea 1: Administración y Recursos Humanos
+      </button>
+
+      <button type="button" class="linea"
+        data-titulo="2. Contabilidad y Marco Legal"
+        data-resumen="Cubre partida doble, estados financieros, punto de equilibrio, IVA, RESICO y trámites para operar una empresa."
+        data-pdf1="03contabilidadfinanzasycostos.pdf"
+        data-nombre1="Contabilidad, finanzas y costos"
+        data-pdf2="04marcolegalyfiscal.pdf"
+        data-nombre2="Marco legal y fiscal">
+        Línea 2: Contabilidad y Marco Legal
+      </button>
+
+      <button type="button" class="linea"
+        data-titulo="3. Mercadotecnia y Emprendimiento"
+        data-resumen="Abarca mezcla de 4 P, ventas, inventarios PEPS, modelo Canvas, plan de negocios y viabilidad económica."
+        data-pdf1="05mercadotecniaventasyproduccion.pdf"
+        data-nombre1="Mercadotecnia, ventas y producción"
+        data-pdf2="06emprendimientoyproyectoempresarial.pdf"
+        data-nombre2="Emprendimiento y proyecto empresarial">
+        Línea 3: Mercadotecnia y Emprendimiento
+      </button>
+    </div>
+  </main>
+
+  <script>
+    const titulo = document.getElementById('vista-titulo');
+    const resumen = document.getElementById('vista-resumen');
+    const link1 = document.getElementById('vista-link1');
+    const link2 = document.getElementById('vista-link2');
+    const lineas = document.querySelectorAll('.linea');
+
+    lineas.forEach((boton) => {
+      boton.addEventListener('click', () => {
+        titulo.textContent = boton.dataset.titulo;
+        resumen.textContent = boton.dataset.resumen;
+        link1.href = boton.dataset.pdf1;
+        link1.textContent = boton.dataset.nombre1;
+        link2.href = boton.dataset.pdf2;
+        link2.textContent = boton.dataset.nombre2;
+
+        lineas.forEach((b) => b.classList.remove('activa'));
+        boton.classList.add('activa');
+      });
+    });
+  </script>
+</body>
+</html>
